@@ -1,8 +1,8 @@
-Tenants, managers, and the proprietors have to focus on Strata cleanliness. This defines the health of occupants and reputation of the residential spaces. However, [Sydney city cleaners](https://highqualitycleaning.com.au/strata-cleaning-services-sydney/) provide huge number of Strata cleaning services, you can find yourself in crossroads when it comes to choosing the right cleaning company for your strata building. 
+Tenants, managers, and the proprietors have to focus on Strata cleanliness. This defines the health of occupants and reputation of the residential spaces. However, [Sydney city cleaners](https://highqualitycleaning.com.au/strata-cleaning-services-sydney/) provide a huge number of Strata cleaning services, you can find yourself in crossroads when it comes to choosing the right cleaning company for your strata building. 
 
 ![](https://miro.medium.com/max/800/1*oUqh3pF4-Wcr8b_vYeaZmw.jpeg)
 
-**Here are some of the most important factors to consider strata cleaning. **
+**Here are some of the most important factors to consider strata cleaning**
 
 **Reputation**- Unlike other residential places, strata consist of many residential rooms. Depending on the complexity and size of the rooms; chances are that the cleaning may go for even weeks. The expert team will arrive at your place during the absentia of the occupants. 
 
