@@ -13,6 +13,6 @@ It is quite often seen in offices that employees are being asked persistently to
 **No loss or damage to resources** 
 
 Maintaining a neat and clean workplace is also crucial in order to make sure those important resources or documents don’t go missing or get damaged. 
-So what are you waiting for? Schedule your space cleaning today with experts at High-Quality Cleaning & Maintenance services. Our expert team has the latest equipment to make your space shine.
+So what are you waiting for? Schedule your space cleaning today with experts at [High-Quality Cleaning & Maintenance services](https://highqualitycleaning.com.au/). Our expert team has the latest equipment to make your space shine.
  
 Feel free to get in touch to discuss your space cleaning or get free quotes for your space cleaning. 
