@@ -14,11 +14,11 @@ Why? because the High Quality Cleaning company was owned and managed by the same
 
 High Quality never runs out of solution & can handle every cleaning hiccup that you may come across. You can trust our whole cleaning regimen to these peeps, and you will never regret hiring us. Top 5 reasons to choose High Quality Cleaning as your cleaning partner are as follows:
 
-•	Fair Cleaning Quote
-•	Trustworthy Cleaners
-•	Low Turnover Rates
-•	Intensive Training
-•	Strong Customer Support
+* Fair Cleaning Quote
+* Trustworthy Cleaners
+* Low Turnover Rates
+* Intensive Training
+* Strong Customer Support
 
 **High Quality Cleaning services to help you** 
 
